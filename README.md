@@ -98,6 +98,17 @@ Every Python file in the repository is listed below. Select a filename to open i
 | --- | --- |
 | [.vscode/settings.json](./.vscode/settings.json) | Workspace-specific Visual Studio Code editor settings. |
 
+## New topic: Python dictionaries
+
+The repository now includes a first set of dictionary exercises. These examples practise creating dictionaries, reading and changing key-value pairs, removing entries, iterating with `.items()`, collecting user input, and using stored values in a simple grade-classification program.
+
+| Exercise | What it covers |
+| --- | --- |
+| [Dictionary basics](./variaveis_compostas/python_dit/ex00.py) | Create and update a dictionary, remove a key, and iterate through its items. |
+| [Student grade and status](./variaveis_compostas/python_dit/ex001.py) | Store a student name and average, then display a status based on the grade. |
+
+Run either exercise from the repository root with `python variaveis_compostas/python_dit/ex00.py` or `python variaveis_compostas/python_dit/ex001.py`.
+
 ## A note on the exercises
 
 These programs are learning snapshots. Some are intentionally simple or revisit the same idea in a different way. Try each program with your own values, observe the output, and compare your approach as the topics become more advanced.
