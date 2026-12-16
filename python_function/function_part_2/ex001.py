@@ -6,7 +6,6 @@ def par(n=0):
     else:
         return False
 
-
 num = int(input('Digite um número: '))
 if par(num):
     print('É par!')
