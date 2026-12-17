@@ -1,3 +1,10 @@
+"""Display divisibility checks for a positive integer.
+
+Topic: For loops.
+Run from the repository root with:
+    python python_repeticao/repFor/ex006.py
+"""
+
 #Programa que leia um números inteiro e diga se ele é primo ou não.
 
 numero = int(input('Escreva um número inteiro: '))

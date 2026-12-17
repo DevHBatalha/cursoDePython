@@ -1,3 +1,10 @@
+"""Print the multiplication table for a chosen integer.
+
+Topic: Operators.
+Run from the repository root with:
+    python python_operators/tabuada.py
+"""
+
 numero = int(input('Escreva um número inteiro: '))
 
 print('A tabuada do número ', numero , ' * ', 1 , ' = ', numero * 1)

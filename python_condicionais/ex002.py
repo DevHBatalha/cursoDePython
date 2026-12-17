@@ -1,3 +1,10 @@
+"""Calculate the mean of two grades and check the threshold.
+
+Topic: Conditionals.
+Run from the repository root with:
+    python python_condicionais/ex002.py
+"""
+
 #Calcular a média de duas notas
 
 primeira_nota = float(input('Escreva a primeira nota: '))

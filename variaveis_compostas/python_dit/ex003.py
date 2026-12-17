@@ -1,4 +1,10 @@
-"""
+"""Collect employment details and estimate retirement age using a sample rule.
+
+Topic: Dictionaries.
+Run from the repository root with:
+    python variaveis_compostas/python_dit/ex003.py
+
+Original exercise notes (Portuguese):
 Lê o nome, o ano de nascimento e a carteira de trabalho.
 Se a pessoa tiver CTPS, lê também o ano de contratação e o salário
 e calcula a idade estimada de aposentadoria.

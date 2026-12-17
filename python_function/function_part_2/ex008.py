@@ -1,4 +1,10 @@
-"""
+"""Run PyHELP, an interactive interface to Python's help() function.
+
+Topic: Function arguments and documentation.
+Run from the repository root with:
+    python python_function/function_part_2/ex008.py
+
+Original exercise notes (Portuguese):
 Sistema de Ajuda Python - PyHELP
 
 Descrição:

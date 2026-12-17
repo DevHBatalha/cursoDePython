@@ -1,3 +1,10 @@
+"""Calculate a sample fine for speed above a threshold.
+
+Topic: Conditionals.
+Run from the repository root with:
+    python python_condicionais/ex004.py
+"""
+
 velocidade_carro = int(input('Escreva a velocidade: '))
 
 if velocidade_carro > 80: 

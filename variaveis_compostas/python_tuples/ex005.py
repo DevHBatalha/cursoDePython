@@ -1,3 +1,10 @@
+"""Slice and sort a tuple of football club names.
+
+Topic: Tuples.
+Run from the repository root with:
+    python variaveis_compostas/python_tuples/ex005.py
+"""
+
 clubes = (
     "Benfica", "FC Porto", "Sporting CP", "SC Braga", "Vitória SC",
     "Boavista FC", "Belenenses", "Marítimo","Nacional","Académica",

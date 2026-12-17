@@ -1,3 +1,10 @@
+"""Collect five integers and report the positions of their minimum and maximum.
+
+Topic: Lists.
+Run from the repository root with:
+    python variaveis_compostas/python_list/ex0001.py
+"""
+
 num_utilizador = []
 
 for numeros in range(5):

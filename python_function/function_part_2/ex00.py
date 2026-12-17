@@ -1,3 +1,10 @@
+"""Inspect a counting function's docstring with help().
+
+Topic: Function arguments and documentation.
+Run from the repository root with:
+    python python_function/function_part_2/ex00.py
+"""
+
 #DocString 
 
 def contador(i, f, p):

@@ -1,6 +1,14 @@
+"""Return a voting status based on a calculated age.
 
+Topic: Function arguments and documentation.
+Run from the repository root with:
+    python python_function/function_part_2/ex004.py
+"""
 
 def voto(anoNascimento):
+    """Return a sample voting status based on the birth year.
+    Arguments: anoNascimento.
+    """
     from datetime import date
     ano_atual = date.today().year
     idade = ano_atual - anoNascimento

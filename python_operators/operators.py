@@ -1,3 +1,10 @@
+"""Demonstrate arithmetic operations on two integers.
+
+Topic: Operators.
+Run from the repository root with:
+    python python_operators/operators.py
+"""
+
 num_1 = int(input('Escreva um número inteiro: '))
 num_2 = int(input('Escreva um número inteiro: '))
 

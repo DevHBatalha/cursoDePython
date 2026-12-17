@@ -1,5 +1,11 @@
-"""
-    Programa onde 4 jogadores joguem um dado e tenham resultados aleatórios. Guarde esses resultados em um dicionário em Python. No final, coloque esse dicionário em ordem, sabendo que o vencedor tirou o maior número no dado.
+"""Roll dice for four players and rank their scores.
+
+Topic: Dictionaries.
+Run from the repository root with:
+    python variaveis_compostas/python_dit/ex002.py
+
+Original exercise notes (Portuguese):
+Programa onde 4 jogadores joguem um dado e tenham resultados aleatórios. Guarde esses resultados em um dicionário em Python. No final, coloque esse dicionário em ordem, sabendo que o vencedor tirou o maior número no dado.
 """
 from random import randint
 from time import sleep

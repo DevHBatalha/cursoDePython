@@ -1,4 +1,14 @@
+"""Count up or down with a configurable step.
+
+Topic: Functions.
+Run from the repository root with:
+    python python_function/ex003.py
+"""
+
 def contador(inicio, fim, passo):
+    """Print a sequence using the given start, end and step.
+    Arguments: inicio, fim, passo.
+    """
     if passo == 0:
         print('O passo não pode ser zero.')
         return

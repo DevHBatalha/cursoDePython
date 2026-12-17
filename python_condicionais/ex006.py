@@ -1,7 +1,12 @@
 # Programa para calcular se o ano é bissexto ou não
-"""
-Regra geral: é bissexto quando o ano é divisível por 4. Mas, se terminar em “00”, só é bissexto se também for divisível por 400. Por exemplo, 2024 e 2000 foram anos bissextos; 1900 não foi.
+"""Check whether a year is a leap year.
 
+Topic: Conditionals.
+Run from the repository root with:
+    python python_condicionais/ex006.py
+
+Original exercise notes (Portuguese):
+Regra geral: é bissexto quando o ano é divisível por 4. Mas, se terminar em “00”, só é bissexto se também for divisível por 400. Por exemplo, 2024 e 2000 foram anos bissextos; 1900 não foi.
 """
 from datetime import date
 

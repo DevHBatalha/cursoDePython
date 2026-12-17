@@ -1,3 +1,10 @@
+"""Calculate the double, triple and square root of a number.
+
+Topic: Operators.
+Run from the repository root with:
+    python python_operators/ex002.py
+"""
+
 numero = int(input('Escreva um número: '))
 print('-' * 40)
 dobro = numero * 2

@@ -1,3 +1,10 @@
+"""Calculate sine, cosine and tangent using radians.
+
+Topic: Standard library modules.
+Run from the repository root with:
+    python modulos/ex003.py
+"""
+
 from math import sin, cos, tan,radians
 
 valor = int(input('Escreva um número inteiro: '))

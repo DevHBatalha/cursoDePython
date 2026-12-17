@@ -1,3 +1,10 @@
+"""Iterate over tuples with indexes and enumerate().
+
+Topic: Tuples.
+Run from the repository root with:
+    python variaveis_compostas/python_tuples/ex002.py
+"""
+
 #Iteração com for dentro das tuplas
 
 lanche = ("Hamburguer", "Suco", "Pizza", "Pudim", "Batata Frita")

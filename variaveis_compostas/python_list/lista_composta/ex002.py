@@ -1,3 +1,10 @@
+"""Separate input numbers into sorted even and odd lists.
+
+Topic: Nested lists and matrices.
+Run from the repository root with:
+    python variaveis_compostas/python_list/lista_composta/ex002.py
+"""
+
 numero_utilizadores = [[],[]]
 valor = 0
 for cont in range(1 , 8):

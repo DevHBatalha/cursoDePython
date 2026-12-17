@@ -1,3 +1,10 @@
+"""Access tuple elements with indexes and slices.
+
+Topic: Tuples.
+Run from the repository root with:
+    python variaveis_compostas/python_tuples/ex00.py
+"""
+
 #A tupla é uma variável composta e imutável, ou seja os seus dados não pode ser alterado.
 
 #              0           1       2        3

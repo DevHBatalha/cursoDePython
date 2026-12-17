@@ -1,3 +1,10 @@
+"""Generate random numbers and find their minimum and maximum.
+
+Topic: Tuples.
+Run from the repository root with:
+    python variaveis_compostas/python_tuples/ex006.py
+"""
+
 #Programa que gera cinco números aleatórios e coloca em uma tupla, depois mostra a listagem de númerps gerados e também indique o menos e o maior valor que estão na tupla.
 from random import randint
 

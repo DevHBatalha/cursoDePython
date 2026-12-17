@@ -1,3 +1,10 @@
+"""Calculate the predecessor and successor of an integer.
+
+Topic: Operators.
+Run from the repository root with:
+    python python_operators/ex001.py
+"""
+
 # criar um programa que mostra o seu antesucessor, prosucessor!
 numero = int(input('Escreva um número inteiro: '))
 predecessor = numero - 1

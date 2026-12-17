@@ -1,3 +1,10 @@
+"""Collect numbers and display them in descending order.
+
+Topic: Lists.
+Run from the repository root with:
+    python variaveis_compostas/python_list/ex00.py
+"""
+
 lista_valores = list()
 res = ''
 while True:

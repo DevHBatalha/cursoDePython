@@ -1,3 +1,10 @@
+"""Inspect a string using character and case checks.
+
+Topic: Primitive types.
+Run from the repository root with:
+    python types_primitives/ex002.py
+"""
+
 palavra = input('Escreva qualquer coisa: ')
 print('-' * 47)
 print('O tipo primitive desse valor é: ', type(palavra))

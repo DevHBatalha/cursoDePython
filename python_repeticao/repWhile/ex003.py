@@ -1,3 +1,10 @@
+"""Run a menu for arithmetic and comparison operations.
+
+Topic: While loops.
+Run from the repository root with:
+    python python_repeticao/repWhile/ex003.py
+"""
+
 # Programa que lê dois valores e apresenta um menu de operações.
 
 primeiro_valor = int(input('Escreva o primeiro número inteiro: '))

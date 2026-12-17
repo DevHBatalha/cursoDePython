@@ -1,3 +1,10 @@
+"""Summarize multiple grades using variadic arguments and a dictionary.
+
+Topic: Function arguments and documentation.
+Run from the repository root with:
+    python python_function/function_part_2/ex007.py
+"""
+
 def notas(*n, sit=False):
     """
         -> Função para analisar notas e situações de vários alunos.

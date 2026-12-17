@@ -1,3 +1,10 @@
+"""Find the smallest and largest of three integers.
+
+Topic: Conditionals.
+Run from the repository root with:
+    python python_condicionais/ex007.py
+"""
+
 #Programa que verifica qual é o maior valor e o menor valor digitado
 
 a = int(input('Escreva o primeiro valor: '))

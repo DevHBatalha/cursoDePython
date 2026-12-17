@@ -1,3 +1,10 @@
+"""Convert an integer to binary, octal or hexadecimal.
+
+Topic: Nested conditionals.
+Run from the repository root with:
+    python python_condicionais/condicoes_aninhadas/ex002.py
+"""
+
 #Programa que leia um número inteiro qualquer e peça para o utilizador escolher qual será a base de conversão.
 numero_utilizador = int(input('Ecreva um número inteiro: '))
 

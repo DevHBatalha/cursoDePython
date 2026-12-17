@@ -1,3 +1,10 @@
+"""Collect five integers and find their minimum and maximum.
+
+Topic: Lists.
+Run from the repository root with:
+    python variaveis_compostas/python_list/ex002.py
+"""
+
 #Programa que recebe 5 números e mostra qual é o maior
 
 lista_num = []

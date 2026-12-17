@@ -1,3 +1,10 @@
+"""Calculate a factorial with an optional display argument.
+
+Topic: Function arguments and documentation.
+Run from the repository root with:
+    python python_function/function_part_2/ex005.py
+"""
+
 def fatorial(n, show=False):
     """
         -> Calcula o Fatorial de um número.

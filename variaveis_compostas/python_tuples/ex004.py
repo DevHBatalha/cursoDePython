@@ -1,3 +1,10 @@
+"""Map an integer from zero to twenty to its written name.
+
+Topic: Tuples.
+Run from the repository root with:
+    python variaveis_compostas/python_tuples/ex004.py
+"""
+
 cont = (
     "Zero", "Um", "Dois", "Três", "Quatro", "Cinco", "Seis",
     "Sete", "Oito", "Nove", "Dez", "Onze", "Doze", "Treze",

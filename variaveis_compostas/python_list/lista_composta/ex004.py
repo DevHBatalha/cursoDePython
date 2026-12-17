@@ -1,10 +1,15 @@
-"""
+"""Sum even matrix values and the third column, and find the maximum in the second row.
+
+Topic: Nested lists and matrices.
+Run from the repository root with:
+    python variaveis_compostas/python_list/lista_composta/ex004.py
+
+Original exercise notes (Portuguese):
 #Estudo de Matriz em Python
 Aprimorar o exercicio  anterior, mostrando no final: 
 A) A soma de todos os valores pares digitados.
 B) A soma dos valores da terceira coluna.
 C) O maior valor da segunda linha.
-
 """
 
 matriz = [[0,0,0], [0,0,0],[0,0,0]]

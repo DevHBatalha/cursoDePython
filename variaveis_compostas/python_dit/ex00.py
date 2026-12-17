@@ -1,3 +1,10 @@
+"""Create, update and remove dictionary entries.
+
+Topic: Dictionaries.
+Run from the repository root with:
+    python variaveis_compostas/python_dit/ex00.py
+"""
+
 #Estudo de Dicionário em Python
 
 pessoa = {'nome': 'Hélio', 'idade': 35, 'sexo': 'M'}

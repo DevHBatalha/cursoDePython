@@ -1,3 +1,10 @@
+"""Access and inspect a dictionary of manager email addresses.
+
+Topic: Dictionaries.
+Run from the repository root with:
+    python variaveis_compostas/python_dit/ex000.py
+"""
+
 #Primeiros passos com dicionários
 
 emails_gerentes = {

@@ -1,8 +1,14 @@
-"""
- programa que leia quatro valores pelo teclado e guarde-os em uma tupla. No final, mostre:
-    A) Quantas vezes apareceu o valor 9.
-    B) Em que posição foi digitado o primeiro valor 3.
-    C) Quais foram os números pares.
+"""Count occurrences, locate a value and filter even numbers.
+
+Topic: Tuples.
+Run from the repository root with:
+    python variaveis_compostas/python_tuples/ex007.py
+
+Original exercise notes (Portuguese):
+programa que leia quatro valores pelo teclado e guarde-os em uma tupla. No final, mostre:
+   A) Quantas vezes apareceu o valor 9.
+   B) Em que posição foi digitado o primeiro valor 3.
+   C) Quais foram os números pares.
 """
 numeros = (int(input('Digite o primeiro número: ')), int(input('Digite o segundo número: ')), int(input('Digite o terceiro número: ')), int(input('Digite o quarto número: ')))
 
