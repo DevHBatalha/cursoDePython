@@ -1,4 +1,10 @@
 def notas(*n, sit=False):
+    """
+        -> Função para analisar notas e situações de vários alunos.
+        :param n: uma ou mais notas dos alunos (aceita várias)
+        :param sit: valor opcional, indica se deve ou não adicionar a situação
+        :retturn: dicionário com várias informações sobre a situação da turma.
+    """
     r = dict()
     r['total'] = len(n)
     r['naior'] = max(n)
@@ -15,5 +21,6 @@ def notas(*n, sit=False):
     return r
 
 #Programa principal
+help(notas)
 resp = notas(5.5, 2.5, 8.5, sit=True)
 print(resp)
