@@ -1,5 +1,5 @@
 #Trabalhar com importações de modulos/funções
-import moeda
+from ex001 import moeda
 
 p = int(input('Digite o preço:€ '))
 
