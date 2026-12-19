@@ -3,12 +3,12 @@
 > A practical collection of Python exercises by Hélio Domingos Tavares Batalha.
 
 ![Python](https://img.shields.io/badge/Python-3-blue?logo=python&logoColor=white)
-![Exercises](https://img.shields.io/badge/Exercises-81-green)
+![Python files](https://img.shields.io/badge/Python_files-93-green)
 ![Focus](https://img.shields.io/badge/Focus-Practice-orange)
 
 ## About
 
-This repository records my progress in Python, from basic input and arithmetic to functions, collections and interactive programs. Each exercise can be run independently. The code uses the Python standard library.
+This repository records my progress in Python, from basic input and arithmetic to functions, collections and interactive programs. Run each exercise with its supporting modules in the original folder structure. The code uses the Python standard library.
 
 The index and module summaries are in English. Some original docstrings, prompts and program messages remain in Portuguese.
 
@@ -42,6 +42,9 @@ In PyHELP, enter a name such as `math`, `list` or `print` to read its documentat
 - [Standard library modules](#standard-library-modules) · 3 exercises
 - [Functions](#functions) · 4 exercises
 - [Function arguments and documentation](#function-arguments-and-documentation) · 9 exercises
+
+- [Error handling](#error-handling) — 2 examples
+- [Modules and packages](#modules-and-packages) — import and reuse functions
 
 ## Exercise index
 
@@ -265,6 +268,46 @@ Expand a topic to view its exercises and learning goals.
 | [`ex006.py`](./python_function/function_part_2/ex006.py) | Use default arguments for a football player profile. |
 | [`ex007.py`](./python_function/function_part_2/ex007.py) | Summarize multiple grades using variadic arguments and a dictionary. |
 | [`ex008.py`](./python_function/function_part_2/ex008.py) | Run PyHELP, an interactive interface to Python's help() function. |
+
+</details>
+
+### Error handling
+
+<details>
+<summary>View examples</summary>
+
+| File | Learning goal |
+| --- | --- |
+| [ex00.py](./python_errors/ex00.py) | Handle invalid input, division by zero and interruption with try, except, else and finally. |
+| [ex001.py](./python_errors/ex001.py) | Explore retrying integer conversion with a reusable input function. |
+
+</details>
+
+### Modules and packages
+
+<details>
+<summary>View examples</summary>
+
+| File | Learning goal |
+| --- | --- |
+| [ex00.py](./python_modulos/ex00.py) | Import the local utilities module and calculate a factorial. |
+| [uteis.py](./python_modulos/uteis.py) | Define reusable calculation functions. |
+| [ex001/teste.py](./python_modulos/ex001/teste.py) | Import currency functions from a subdirectory. |
+| [ex001/moeda.py](./python_modulos/ex001/moeda.py) | Define price adjustments, doubling and halving. |
+| [ex002/teste.py](./python_modulos/ex002/teste.py) | Use a module in the same folder and format monetary values. |
+| [ex002/moeda.py](./python_modulos/ex002/moeda.py) | Implement calculations and currency formatting. |
+| [ex003/teste.py](./python_modulos/ex003/teste.py) | Import the currency module from the utilidadescev package. |
+| [utilidadescev/moeda](./python_modulos/ex003/utilidadescev/moeda/__init__.py) | Group currency functions and a formatted summary in a package. |
+| [utilidadescev/dado](./python_modulos/ex003/utilidadescev/dado/__init__.py) | Explore a separate package for dice utilities. |
+
+Run these examples from the repository root:
+
+~~~bash
+python python_modulos/ex001/teste.py
+python python_modulos/ex002/teste.py
+python python_modulos/ex003/teste.py
+python python_errors/ex00.py
+~~~
 
 </details>
 
