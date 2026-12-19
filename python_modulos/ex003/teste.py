@@ -1,9 +1,5 @@
-# Trabalhar com importações de módulos e funções
-import moeda
+# Trabalhar com pacotes
+from utilidadescev import moeda
 
-p = float(input('Digite o preço:€ '))
-
-print(f'O dobro de {moeda.moeda(p)} é {moeda.dobro(p, True)}')
-print(f'A metade de {moeda.moeda(p)} é {moeda.metade(p, True)}')
-print(f'Aumentando 10%, temos {moeda.aumentar(p, 10, True)}')
-print(f'Diminuindo 10%, temos {moeda.diminuir(p, 13, True)}')
+p = float(input('Digite o preço: '))
+moeda.resumo(p, 20, 12)

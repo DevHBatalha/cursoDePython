@@ -5,5 +5,12 @@
     "strings": "off",
     "other": "off"
   },
-  "editor.suggestOnTriggerCharacters": false
+  "editor.suggestOnTriggerCharacters": false,
+  "python-envs.pythonProjects": [
+    {
+      "path": "python_modulos/ex003",
+      "envManager": "ms-python.python:venv",
+      "packageManager": "ms-python.python:pip"
+    }
+  ]
 }
